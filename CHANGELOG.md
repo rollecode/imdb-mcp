@@ -1,3 +1,7 @@
+### 1.0.1: 2026-12-08
+
+* Fix leaked connections hanging the server
+
 ### 1.0.0: 2026-10-24
 
 * Add titles, people, credits, episodes, reviews and box office
