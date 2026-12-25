@@ -1,3 +1,9 @@
+### 1.0.2: 2026-12-25
+
+* Show where access goes on login page
+* Block other sites from framing login page
+* Hide server paths from error replies
+
 ### 1.0.1: 2026-12-08
 
 * Fix leaked connections hanging the server
